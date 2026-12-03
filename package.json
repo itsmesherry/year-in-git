@@ -39,6 +39,24 @@
   "allowScripts": {
     "esbuild": false
   },
+  "files": [
+    "scripts",
+    "src",
+    "public/soundtrack.wav",
+    "remotion.config.ts",
+    "tsconfig.json"
+  ],
+  "keywords": [
+    "github-wrapped",
+    "wrapped",
+    "year-in-review",
+    "github",
+    "github-stats",
+    "contributions",
+    "remotion",
+    "video",
+    "cli"
+  ],
   "bin": {
     "year-in-git": "scripts/wrapped.mjs"
   },

@@ -1,6 +1,15 @@
-# year-in-git
+<h1 align="center">year-in-git</h1>
 
-Your GitHub year as a 30-second video, with a soundtrack.
+<p align="center"><b>Your GitHub Wrapped, as a 30-second video with a soundtrack.</b><br>
+Commits, streak, languages, coding hours and merged PRs, animated and ready to post. One command, rendered on your machine.</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/year-in-git"><img src="https://img.shields.io/npm/v/year-in-git?color=39d353&labelColor=0d1117" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/year-in-git"><img src="https://img.shields.io/npm/dt/year-in-git?color=39d353&labelColor=0d1117" alt="npm downloads"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/itsmesherry/year-in-git?color=39d353&labelColor=0d1117" alt="MIT license"></a>
+</p>
+
+<p align="center"><img src="assets/demo.gif" width="720" alt="year-in-git demo: the year slams in, contributions roll up, a 3D contribution city, a Night Owl persona, and a shareable card"></p>
 
 ```bash
 npx year-in-git <your-github-username>
