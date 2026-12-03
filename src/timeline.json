@@ -1,0 +1,15 @@
+{
+  "fps": 30,
+  "beat": 15,
+  "transition": 10,
+  "scenes": [
+    ["intro", 100],
+    ["total", 130],
+    ["skyline", 175],
+    ["streak", 130],
+    ["clock", 145],
+    ["langs", 115],
+    ["prs", 100],
+    ["outro", 190]
+  ]
+}

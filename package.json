@@ -1,15 +1,21 @@
 {
-  "name": "github-wrapped-2026",
+  "name": "year-in-git",
   "version": "1.0.0",
-  "description": "My Remotion video",
-  "repository": {},
-  "license": "UNLICENSED",
+  "description": "Your GitHub year as a 30-second video. npx year-in-git <username>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsmesherry/year-in-git.git"
+  },
+  "homepage": "https://github.com/itsmesherry/year-in-git#readme",
+  "license": "MIT",
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"
   },
-  "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/transitions": "4.0.548",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.548"
@@ -26,9 +32,15 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "wrapped": "node scripts/wrapped.mjs",
+    "music": "node scripts/music.mjs"
   },
   "allowScripts": {
     "esbuild": false
-  }
+  },
+  "bin": {
+    "year-in-git": "scripts/wrapped.mjs"
+  },
+  "type": "module"
 }
