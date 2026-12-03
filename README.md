@@ -6,7 +6,7 @@ Your GitHub year as a 30-second video, with a soundtrack.
 npx year-in-git <your-github-username>
 ```
 
-You get `out/<username>-<year>.mp4`: 1920×1080, about 34 seconds, made to post on X and Threads.
+You get `<username>-<year>.mp4` in the folder you ran it from: 1920×1080, about 34 seconds, made to post on X and Threads.
 
 ## What's in it
 
@@ -40,6 +40,7 @@ npx year-in-git octocat --year 2025 --tz America/New_York
 - `--tz` sets the time zone for the coding clock. It defaults to your machine's time zone.
 - `--outro glow|aurora|city|grid` picks what's behind the last card: an aurora in your language colours (the default), a green glow, your 3D city orbiting, or your contribution graph with a light sweeping across it.
 - `--music track.mp3` plays your own track instead of the built-in score. The hits, ticks and whooshes stay, so the animation still lands.
+- `--out file.mp4` picks where the video goes.
 
 ## Develop
 
